@@ -1,6 +1,6 @@
 # APC Mini Control
 
-Aplicación portable para Windows que convierte el **Akai APC Mini MK2** en una superficie de control personalizable para MIDI, audio, Windows y VoiceMeeter. Incluye una interfaz oscura , perfiles y controles en español e inglés.
+Aplicación portable para Windows que convierte el **Akai APC Mini MK2** en una superficie de control personalizable para MIDI, audio, Windows y VoiceMeeter. Incluye una interfaz oscura personalizada, perfiles y controles en español e inglés.
 
 ![Vista animada de APC Mini Control](apc-mini-control-demo.gif)
 
