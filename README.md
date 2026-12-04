@@ -64,3 +64,9 @@ VB-CABLE crea una entrada y una salida de audio virtuales que se pueden seleccio
 ## Protocolo MIDI
 
 El mapa sigue el [protocolo de comunicaciones APC Mini MK2 v1.0 de Akai](https://cdn.inmusicbrands.com/akai/attachments/APC%20mini%20mk2%20-%20Communication%20Protocol%20-%20v1.0.pdf): pads 0–63; faders CC `0x30`–`0x38`; T1–T8 `0x64`–`0x6B`; botones Scene `0x70`–`0x77`; Shift `0x7A`.
+
+## Aviso de Windows
+
+### El ejecutable de prueba carece de firma Authenticode. Microsoft Defender SmartScreen puede mostrar un aviso de aplicación desconocida al abrir un EXE descargado.
+
+[Cómo funciona SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen/reputation)
