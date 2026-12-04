@@ -38,7 +38,7 @@ Aplicación portable para Windows que convierte el **Akai APC Mini MK2** en una 
 - Guarda perfiles y configuración, incluida la salida del reproductor de audio.
 - Opción para iniciar con Windows y para minimizar al área de notificación junto al reloj.
 - Interfaz en español e inglés.
-- Comprobación de actualizaciones desde la aplicación. Para consultar las Releases mientras el repositorio sea privado, se necesita un token de GitHub con acceso de lectura; Windows lo guarda cifrado para el usuario actual.
+- Comprobación de actualizaciones desde la aplicación. El repositorio es público, así que el actualizador consulta las Releases sin token. Cuando aparezca una versión nueva, la aplicación puede descargar el ZIP publicado en esa Release.
 
 ## VoiceMeeter Banana y VB-CABLE
 
